@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Reign D. Sotto — Fourth-year Computer Science student at City College of Angeles and aspiring IT professional."
+  />
+  <title>Reign D. Sotto | Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter (clean, modern typography with system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       NAVIGATION BAR
+       Sticky top bar with personal logo, section links, and mobile toggle
+       ===================================================================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <!-- Personal Logo / Name on the Left -->
+      <a href="#home" class="brand" aria-label="Reign D. Sotto Home">
+        <span class="brand-monogram" aria-hidden="true">RDS</span>
+        <span class="brand-name">Reign D. Sotto</span>
+      </a>
+
+      <!-- Hamburger Menu Button (Visible on Mobile & Tablet) -->
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         HERO SECTION
+         Introduces Reign D. Sotto with profile image, role, and CTA buttons
+         =================================================================== -->
+    <section id="home" class="hero section">
+      <!-- Subtle Animated Navy Background Accents -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-grid"></div>
+      </div>
+
+      <div class="container hero-container">
+        <!-- Left Column: Introduction & Actions -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>BS Computer Science &bull; City College of Angeles</span>
+          </div>
+
+          <h1 class="hero-name">Reign D. Sotto</h1>
+
+          <p class="hero-title">
+            <span class="accent-text">Computer Science Student</span>
+          </p>
+
+          <p class="hero-intro">
+            Hello! I'm Reign D. Sotto, a fourth-year Bachelor of Science in
+            Computer Science student at City College of Angeles seeking an
+            internship opportunity to apply academic knowledge, develop
+            technical skills, and gain practical industry experience. Eager to
+            learn new technologies, contribute to team projects, and enhance
+            problem-solving and professional skills.
+          </p>
+
+          <!-- Primary Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Media Profiles -->
+          <div class="hero-socials" aria-label="Social Media Profiles">
+            <span class="socials-label">Connect:</span>
+            <a
+              href="https://github.com/Reign-coderist"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-link"
+              aria-label="Reign D. Sotto on GitHub"
+              title="GitHub: Reign-coderist"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/sotto-reign-22006941a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-link"
+              aria-label="Reign D. Sotto on LinkedIn"
+              title="LinkedIn: Reign Sotto"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Profile Picture -->
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <img
+              src="assets/profile/Reign_Profile.jpg"
+              alt="Profile portrait of Reign D. Sotto"
+              class="profile-img"
+              width="600"
+              height="600"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ABOUT ME SECTION
+         Two-column layout with visual element, educational info, and bio card
+         =================================================================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Visual Element + Quick Education Summary -->
+          <div class="about-visual-col">
+            <div class="about-photo-card card">
+              <img
+                src="assets/profile/Reign_Profile.jpg"
+                alt="Reign D. Sotto — Computer Science Student"
+                class="about-img"
+                width="600"
+                height="600"
+              />
+              <div class="about-quick-facts">
+                <div class="fact-item">
+                  <span class="fact-label">Degree</span>
+                  <span class="fact-value">B.S. in Computer Science</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-label">Institution</span>
+                  <span class="fact-value">City College of Angeles</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-label">Location</span>
+                  <span class="fact-value">Angeles City, Pampanga</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Personal Introduction Card & Key Strengths -->
+          <div class="about-content-col">
+            <div class="card about-intro-card">
+              <div class="card-header-inline">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <h3>Personal Introduction</h3>
+              </div>
+
+              <p>
+                I'm currently pursuing a Bachelor of Science in Computer Science
+                at City College of Angeles. Throughout my academic journey, I
+                have gained foundational knowledge in programming, software
+                development, networking, database management, and graphic
+                design.
+              </p>
+              <p>
+                I consider myself hardworking, patient, detail-oriented, and
+                adaptable. I enjoy learning new technologies, solving problems,
+                and continuously improving my technical abilities.
+              </p>
+
+              <!-- Core Personal Qualities -->
+              <div class="traits-row" aria-label="Core Personal Qualities">
+                <span class="trait-badge">Hardworking</span>
+                <span class="trait-badge">Patient</span>
+                <span class="trait-badge">Detail-Oriented</span>
+                <span class="trait-badge">Adaptable</span>
+              </div>
+            </div>
+
+            <!-- Educational Background Highlight Card -->
+            <div class="card about-edu-highlight">
+              <div class="card-header-inline">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h3>Academic Background</h3>
+                  <p class="muted-sub">2023 – Present &bull; Fourth-Year Student</p>
+                </div>
+              </div>
+              <p class="edu-highlight-text">
+                <strong>Bachelor of Science in Computer Science</strong> at
+                City College of Angeles — building a well-rounded foundation in
+                software development, data analytics, computer networking, and
+                visual design.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TECHNICAL SKILLS SECTION
+         Categorized skill cards representing foundational academic experience
+         =================================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Foundational Competencies</span>
+          <h2 class="section-title">My Skills</h2>
+          <p class="section-subtitle">
+            Technologies, tools, and interpersonal strengths developed through
+            academic coursework, certifications, and hands-on projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming and Development -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <div>
+                <h3>Programming &amp; Development</h3>
+                <span class="skill-context">Foundational Experience</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Java</li>
+              <li class="skill-tag">HTML</li>
+              <li class="skill-tag">CSS</li>
+              <li class="skill-tag">Bootstrap</li>
+              <li class="skill-tag">Android Studio</li>
+              <li class="skill-tag">Firebase</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Data Analytics -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
+              <div>
+                <h3>Data Analytics</h3>
+                <span class="skill-context">Foundational Experience</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Microsoft Excel</li>
+              <li class="skill-tag">Power BI</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Networking and Systems -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <div>
+                <h3>Networking &amp; Systems</h3>
+                <span class="skill-context">Foundational Experience</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Linux</li>
+              <li class="skill-tag">Networking Fundamentals</li>
+              <li class="skill-tag">Computer Hardware and Software</li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Graphic Design -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </span>
+              <div>
+                <h3>Graphic Design</h3>
+                <span class="skill-context">Foundational Experience</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Adobe Photoshop</li>
+            </ul>
+          </article>
+
+          <!-- Category 5: Other Skills (Spans wider on larger screens for balanced grid) -->
+          <article class="card skill-card skill-card-wide">
+            <div class="skill-card-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Other Skills</h3>
+                <span class="skill-context">Professional &amp; Interpersonal Strengths</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Communication</li>
+              <li class="skill-tag">Teamwork</li>
+              <li class="skill-tag">Adaptability</li>
+              <li class="skill-tag">Critical Thinking</li>
+              <li class="skill-tag">Problem-Solving</li>
+              <li class="skill-tag">Willingness to Learn</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ACADEMIC PROJECTS SECTION
+         Large project showcase cards for CalTrack and Renozo
+         =================================================================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Featured Academic Work</span>
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-subtitle">
+            Selected academic projects highlighting mobile application
+            development and visual brand identity design.
+          </p>
+        </div>
+
+        <div class="projects-list">
+          <!-- PROJECT 1: CalTrack -->
+          <article class="card project-card">
+            <div class="project-media">
+              <img
+                src="assets/projects/front_page.jpg"
+                alt="CalTrack Android application — Front screen"
+                class="project-img"
+                id="caltrack-main-img"
+                width="922"
+                height="2049"
+              />
+              <div class="project-gallery-thumbs" role="group" aria-label="CalTrack application screenshots">
+                <button
+                  type="button"
+                  class="project-thumb-btn is-active"
+                  data-project-img="assets/projects/front_page.jpg"
+                  data-project-alt="CalTrack Android application — Front screen"
+                  aria-label="View CalTrack front screen"
+                >
+                  <img src="assets/projects/front_page.jpg" alt="Front screen thumbnail" />
+                </button>
+                <button
+                  type="button"
+                  class="project-thumb-btn"
+                  data-project-img="assets/projects/login_page.jpg"
+                  data-project-alt="CalTrack Android application — Login screen"
+                  aria-label="View CalTrack login screen"
+                >
+                  <img src="assets/projects/login_page.jpg" alt="Login screen thumbnail" />
+                </button>
+                <button
+                  type="button"
+                  class="project-thumb-btn"
+                  data-project-img="assets/projects/home_page.jpg"
+                  data-project-alt="CalTrack Android application — Home dashboard"
+                  aria-label="View CalTrack home dashboard"
+                >
+                  <img src="assets/projects/home_page.jpg" alt="Home screen thumbnail" />
+                </button>
+                <button
+                  type="button"
+                  class="project-thumb-btn"
+                  data-project-img="assets/projects/cal_log_page.jpg"
+                  data-project-alt="CalTrack Android application — Calorie log screen"
+                  aria-label="View CalTrack calorie log screen"
+                >
+                  <img src="assets/projects/cal_log_page.jpg" alt="Calorie log screen thumbnail" />
+                </button>
+                <button
+                  type="button"
+                  class="project-thumb-btn"
+                  data-project-img="assets/projects/calculator_page.jpg"
+                  data-project-alt="CalTrack Android application — Calorie calculator screen"
+                  aria-label="View CalTrack calculator screen"
+                >
+                  <img src="assets/projects/calculator_page.jpg" alt="Calculator screen thumbnail" />
+                </button>
+                <button
+                  type="button"
+                  class="project-thumb-btn"
+                  data-project-img="assets/projects/side_user_nav_bar.jpg"
+                  data-project-alt="CalTrack Android application — User navigation drawer"
+                  aria-label="View CalTrack navigation drawer"
+                >
+                  <img src="assets/projects/side_user_nav_bar.jpg" alt="Navigation drawer thumbnail" />
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Mobile Application</span>
+                <span class="project-date">May 2025</span>
+              </div>
+              <h3 class="project-title">
+                CalTrack – Smart Calorie Tracking and Meal Monitoring Application
+              </h3>
+              <p class="project-description">
+                Developed an Android mobile application designed to help users
+                track their daily calorie intake, record meals, calculate calorie
+                requirements, and receive personalized meal recommendations.
+              </p>
+              <div class="project-tech-block">
+                <span class="tech-label">Technologies Used</span>
+                <div class="tech-badges">
+                  <span class="tech-badge">Java</span>
+                  <span class="tech-badge">Android Studio</span>
+                  <span class="tech-badge">Firebase</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Renozo -->
+          <article class="card project-card project-card-reverse">
+            <div class="project-media">
+              <img
+                src="assets/projects/Renozo_Poster.png"
+                alt="Renozo luxury watch branding template poster"
+                class="project-img"
+                width="315"
+                height="944"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Graphic Design &amp; Branding</span>
+                <span class="project-date">March 2025</span>
+              </div>
+              <h3 class="project-title">
+                Renozo – Luxury Watch Branding Template
+              </h3>
+              <p class="project-description">
+                Designed a luxury watch branding template using graphic design
+                principles, typography, color combinations, and visual elements
+                to establish a consistent brand identity.
+              </p>
+              <div class="project-tech-block">
+                <span class="tech-label">Tool Used</span>
+                <div class="tech-badges">
+                  <span class="tech-badge">Adobe Photoshop</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CERTIFICATIONS SECTION
+         5 certificate cards with click-to-preview lightbox functionality
+         =================================================================== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Verified Learning &amp; Training</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">
+            Click any certificate card to view a larger preview.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- CERTIFICATE 1 -->
+          <article class="card cert-card">
+            <button
+              type="button"
+              class="cert-preview-trigger"
+              data-cert-img="assets/certificates/December 8, 2026.png"
+              data-cert-title="Linux Essentials"
+              data-cert-issuer="Cisco Networking Academy in collaboration with NDG – City College of Angeles"
+              data-cert-date="December 8, 2026"
+              aria-label="Preview Linux Essentials certificate"
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="assets/certificates/December 8, 2026.png"
+                  alt="Linux Essentials certificate"
+                  class="cert-thumb"
+                  width="1134"
+                  height="865"
+                />
+                <span class="cert-zoom-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Preview
+                </span>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">December 8, 2026</span>
+                <h3 class="cert-title">Linux Essentials</h3>
+                <p class="cert-issuer">
+                  Cisco Networking Academy in collaboration with NDG – City College of Angeles
+                </p>
+              </div>
+            </button>
+          </article>
+
+          <!-- CERTIFICATE 2 -->
+          <article class="card cert-card">
+            <button
+              type="button"
+              class="cert-preview-trigger"
+              data-cert-img="assets/certificates/November 11, 2026.png"
+              data-cert-title="Getting Started with Generative AI"
+              data-cert-issuer="IBM SkillsBuild"
+              data-cert-date="November 11, 2026"
+              aria-label="Preview Getting Started with Generative AI certificate"
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="assets/certificates/November 11, 2026.png"
+                  alt="Getting Started with Generative AI certificate"
+                  class="cert-thumb"
+                  width="1049"
+                  height="807"
+                />
+                <span class="cert-zoom-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Preview
+                </span>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">November 11, 2026</span>
+                <h3 class="cert-title">Getting Started with Generative AI</h3>
+                <p class="cert-issuer">IBM SkillsBuild</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- CERTIFICATE 3 -->
+          <article class="card cert-card">
+            <button
+              type="button"
+              class="cert-preview-trigger"
+              data-cert-img="assets/certificates/September 14, 2026.png"
+              data-cert-title="Introduction to AI Literacy and Responsible Use"
+              data-cert-issuer="MAPUA University in collaboration with Arizona State University"
+              data-cert-date="September 14, 2026"
+              aria-label="Preview Introduction to AI Literacy and Responsible Use certificate"
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="assets/certificates/September 14, 2026.png"
+                  alt="Introduction to AI Literacy and Responsible Use certificate"
+                  class="cert-thumb"
+                  width="1045"
+                  height="736"
+                />
+                <span class="cert-zoom-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Preview
+                </span>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">September 14, 2026</span>
+                <h3 class="cert-title">
+                  Introduction to AI Literacy and Responsible Use
+                </h3>
+                <p class="cert-issuer">
+                  MAPUA University in collaboration with Arizona State University
+                </p>
+              </div>
+            </button>
+          </article>
+
+          <!-- CERTIFICATE 4 -->
+          <article class="card cert-card">
+            <button
+              type="button"
+              class="cert-preview-trigger"
+              data-cert-img="assets/certificates/June 6, 2026.png"
+              data-cert-title="CCNA: Enterprise Networking, Security, and Automation"
+              data-cert-issuer="Cisco Networking Academy – City College of Angeles"
+              data-cert-date="June 6, 2026"
+              aria-label="Preview CCNA Enterprise Networking, Security, and Automation certificate"
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="assets/certificates/June 6, 2026.png"
+                  alt="CCNA Enterprise Networking, Security, and Automation certificate"
+                  class="cert-thumb"
+                  width="998"
+                  height="668"
+                />
+                <span class="cert-zoom-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Preview
+                </span>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">June 6, 2026</span>
+                <h3 class="cert-title">
+                  CCNA: Enterprise Networking, Security, and Automation
+                </h3>
+                <p class="cert-issuer">
+                  Cisco Networking Academy – City College of Angeles
+                </p>
+              </div>
+            </button>
+          </article>
+
+          <!-- CERTIFICATE 5 -->
+          <article class="card cert-card">
+            <button
+              type="button"
+              class="cert-preview-trigger"
+              data-cert-img="assets/certificates/January 22, 2025.png"
+              data-cert-title="CCNA: Introduction to Networks"
+              data-cert-issuer="Cisco Networking Academy – City College of Angeles"
+              data-cert-date="January 22, 2025"
+              aria-label="Preview CCNA Introduction to Networks certificate"
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="assets/certificates/January 22, 2025.png"
+                  alt="CCNA Introduction to Networks certificate"
+                  class="cert-thumb"
+                  width="1207"
+                  height="806"
+                />
+                <span class="cert-zoom-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Preview
+                </span>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">January 22, 2025</span>
+                <h3 class="cert-title">CCNA: Introduction to Networks</h3>
+                <p class="cert-issuer">
+                  Cisco Networking Academy – City College of Angeles
+                </p>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         WORK EXPERIENCE SECTION
+         Professional timeline layout
+         =================================================================== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Professional History</span>
+          <h2 class="section-title">Work Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- POSITION 1 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Language Assessor</h3>
+                  <p class="timeline-org">GnGn Eikaiwa Phils., Inc.</p>
+                </div>
+                <span class="timeline-period">2025–2026</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Evaluated English language proficiency through audio
+                  assessments.
+                </li>
+                <li>
+                  Transcribed and documented assessment responses.
+                </li>
+                <li>
+                  Scored responses based on established evaluation criteria.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- POSITION 2 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Freelance Artist</h3>
+                  <p class="timeline-org">Independent Freelance</p>
+                </div>
+                <span class="timeline-period">2019–2023</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Created personalized artwork based on client requests.
+                </li>
+                <li>
+                  Managed project timelines and met agreed deadlines.
+                </li>
+                <li>
+                  Communicated with clients to understand their needs.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EDUCATION & ACHIEVEMENTS SECTIONS
+         Clean education timeline and academic achievement cards
+         =================================================================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="card edu-card edu-card-current">
+            <span class="edu-period">2023 – Present</span>
+            <h3 class="edu-degree">Bachelor of Science in Computer Science</h3>
+            <p class="edu-school">City College of Angeles</p>
+          </article>
+
+          <article class="card edu-card">
+            <span class="edu-period">2021 – 2023</span>
+            <h3 class="edu-degree">Senior High School – STEM Strand</h3>
+            <p class="edu-school">Holy Angel University</p>
+          </article>
+
+          <article class="card edu-card">
+            <span class="edu-period">2017 – 2021</span>
+            <h3 class="edu-degree">Junior High School</h3>
+            <p class="edu-school">Holy Angel University</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Recognition</span>
+          <h2 class="section-title">Achievements</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="card achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </span>
+            <div class="achievement-body">
+              <span class="achievement-year">2023–2024</span>
+              <h3 class="achievement-title">Dean's Lister</h3>
+              <p class="achievement-org">City College of Angeles</p>
+            </div>
+          </article>
+
+          <article class="card achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </span>
+            <div class="achievement-body">
+              <span class="achievement-year">2021–2023</span>
+              <h3 class="achievement-title">Senior High School – With Honors</h3>
+              <p class="achievement-org">Holy Angel University</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT SECTION
+         Direct contact details, social placeholders, and validated static form
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            I'm always open to learning opportunities, collaborations, and
+            professional connections. Feel free to contact me.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact Details -->
+          <div class="card contact-info-card">
+            <h3>Contact Information</h3>
+            <p class="contact-lead">
+              Reach out directly via email or phone, or connect through my
+              profiles below.
+            </p>
+
+            <ul class="contact-details-list">
+              <li>
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Name</span>
+                  <span class="detail-value">Reign D. Sotto</span>
+                </div>
+              </li>
+
+              <li>
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Angeles City, Pampanga, Philippines</span>
+                </div>
+              </li>
+
+              <li>
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Email</span>
+                  <a href="mailto:reignsotto0@gmail.com" class="detail-link">
+                    reignsotto0@gmail.com
+                  </a>
+                </div>
+              </li>
+
+              <li>
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Contact Number</span>
+                  <a href="tel:09495087572" class="detail-link">0949-508-7572</a>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-cta-group">
+              <a href="mailto:reignsotto0@gmail.com" class="btn btn-primary">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>Send Email</span>
+              </a>
+
+              <!-- GitHub & LinkedIn Profile Links -->
+              <div class="profile-placeholder-links">
+                <a
+                  href="https://github.com/Reign-coderist"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm social-btn"
+                  aria-label="Reign D. Sotto on GitHub"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/sotto-reign-22006941a"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm social-btn"
+                  aria-label="Reign D. Sotto on LinkedIn"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Contact Form with Input Validation -->
+          <div class="card contact-form-card">
+            <h3>Send a Message</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="OJT Opportunity, Collaboration, or Inquiry"
+                  required
+                />
+                <span class="field-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Validate &amp; Prepare Message
+              </button>
+
+              <!-- Form Status Message -->
+              <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       Name, title, quick navigation links, social icons, and copyright
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <p class="footer-name">Reign D. Sotto</p>
+        <p class="footer-role">Computer Science Student</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Quick Links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a
+          href="https://github.com/Reign-coderist"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon-link"
+          aria-label="Reign D. Sotto on GitHub"
+          title="GitHub: Reign-coderist"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/sotto-reign-22006941a"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon-link"
+          aria-label="Reign D. Sotto on LinkedIn"
+          title="LinkedIn: Reign Sotto"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+        </a>
+        <a
+          href="mailto:reignsotto0@gmail.com"
+          class="social-icon-link"
+          aria-label="Email Reign D. Sotto"
+          title="reignsotto0@gmail.com"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Reign D. Sotto. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       CERTIFICATE PREVIEW MODAL (LIGHTBOX)
+       Opens when a user clicks any certificate card
+       ===================================================================== -->
+  <div
+    class="modal-overlay"
+    id="certificate-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-cert-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+        aria-label="Close certificate preview"
+      >
+        &times;
+      </button>
+      <div class="modal-image-wrap">
+        <img src="" alt="" id="modal-cert-img" />
+      </div>
+      <div class="modal-caption">
+        <span class="cert-date" id="modal-cert-date"></span>
+        <h3 id="modal-cert-title"></h3>
+        <p id="modal-cert-issuer"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       BACK-TO-TOP BUTTON
+       ===================================================================== -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
